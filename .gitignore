@@ -1,0 +1,103 @@
+# ====================== Visual Studio / Rider / VS Code ======================
+.vs/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.suo.*
+*.cache
+*.log
+*.docstates
+*.vspscc
+*.vssscc
+*.ncb
+*.sdf
+*.opensdf
+*.opendb
+*.psess
+*.swp
+*.tmp
+.vscode/
+*.code-workspace
+
+# ====================== .NET Build Output ======================
+bin/
+obj/
+x64/
+x86/
+Debug/
+Release/
+publish/
+bin/**/*
+obj/**/*
+[Dd]ebug/
+[Rr]elease/
+[Pp]ublish/
+packages/
+*.nuspec
+*.nupkg
+*.snupkg
+
+# ====================== .NET Runtime / Cache ======================
+.vs/
+.vscode/
+.idea/
+.vsconfig
+*.log
+*.svclog
+[Dd]iagnostics/
+[Pp]ublishProfiles/
+[Rr]esharper/
+[Rr]esharper.*
+_ReSharper*/
+*.[Rr]eSharper.user
+*.DotSettings.user
+.dotnet/
+.nuget/
+.local-nuget/
+
+# ====================== Test Results ======================
+TestResults/
+.vs/TestResults/
+*.trx
+*.coverage
+*.coveragexml
+*.vsmdi
+*.testsettings
+*.runsettings
+
+# ====================== Static & Temp ======================
+*.bak
+*.backup
+*.zip
+*.rar
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# ====================== Sensitive / Local Config ======================
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.local
+.env
+.env.*
+.env.local
+appsettings.*.secret.json
+
+# ====================== Serilog 日志文件（你的项目用了Serilog）======================
+*.log.txt
+logs/
+
+# ====================== 项目特有：学习资料（不需要上传）======================
+CSharp上位机学习资料/
+CSharp上位机学习资料.zip
+
+# ====================== 项目特有：Rider/IDE配置文件 ======================
+WinFormsApp1.sln.DotSettings
+WinFormsApp1.sln.DotSettings.user
+WinFormsApp1.csproj.DotSettings
